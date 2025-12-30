@@ -1,0 +1,31 @@
+package org.onedroid.radiowave.domain
+
+import kotlinx.coroutines.flow.Flow
+import org.onedroid.radiowave.app.utils.DataError
+import org.onedroid.radiowave.app.utils.EmptyResult
+import org.onedroid.radiowave.app.utils.Result
+
+interface RadioRepository {
+    suspend fun searchRadios(
+        query: String,
+        countryCodes: List<String>? = null,
+        languages: List<String>? = null
+    ): Result<List<Radio>, DataError.Remote>
+
+    suspend fun getRadios(
+        offset: Int,
+        limit: Int,
+        countryCodes: List<String>? = null,
+        languages: List<String>? = null
+    ): Result<List<Radio>, DataError.Remote>
+
+    suspend fun getCountries(): Result<List<Country>, DataError.Remote>
+    suspend fun getLanguages(): Result<List<Language>, DataError.Remote>
+
+    suspend fun saveRadio(radio: Radio): EmptyResult<DataError.Local>
+    suspend fun deleteFromSaved(id: String)
+    suspend fun isSaved(id: String): Flow<Boolean>
+    suspend fun insertRecentlyUpdatedRadios(radios: List<Radio>): EmptyResult<DataError.Local>
+    fun getRecentlyUpdatedRadios(): Flow<List<Radio>>
+    fun getSavedRadios(): Flow<List<Radio>>
+}

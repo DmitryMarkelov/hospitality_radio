@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/drawable_ic_circle.xml.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/drawable/ic_circle.xml"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xhdpi_ic_launcher_background.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-hdpi_ic_launcher_background.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/drawable_app_icon.xml.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/drawable/app_icon.xml"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-mdpi_ic_launcher_monochrome.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-mdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-mdpi_ic_launcher_background.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxhdpi_ic_launcher_background.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/drawable_ic_launcher_background.xml.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xhdpi_ic_launcher_monochrome.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-hdpi_ic_launcher_monochrome.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-hdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/mipmap-xxxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/mipmap-xxxhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "org.onedroid.radiowave.composeApp-debug-71:/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "org.onedroid.radiowave.composeApp-androidMain-73:/drawable-v24/ic_launcher_foreground.xml"
+    }
+]
