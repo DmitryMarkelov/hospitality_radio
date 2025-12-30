@@ -1,0 +1,922 @@
+2025-12-29 13:11:56.563 31871-31871 CompatChangeReporter    org.onedroid.radiowave               D  Compat change id reported: 202956589; UID 10217; state: ENABLED
+2025-12-29 13:11:56.580 31871-31871 GraphicsEnvironment     org.onedroid.radiowave               V  Currently set values for:
+2025-12-29 13:11:56.580 31871-31871 GraphicsEnvironment     org.onedroid.radiowave               V    angle_gl_driver_selection_pkgs=[]
+2025-12-29 13:11:56.580 31871-31871 GraphicsEnvironment     org.onedroid.radiowave               V    angle_gl_driver_selection_values=[]
+2025-12-29 13:11:56.580 31871-31871 GraphicsEnvironment     org.onedroid.radiowave               V  Global.Settings values are invalid: number of packages: 0, number of values: 0
+2025-12-29 13:11:56.581 31871-31871 GraphicsEnvironment     org.onedroid.radiowave               V  Neither updatable production driver nor prerelease driver is supported.
+2025-12-29 13:11:56.603 31871-31871 CompatChangeReporter    org.onedroid.radiowave               D  Compat change id reported: 279646685; UID 10217; state: ENABLED
+2025-12-29 13:11:56.719 31871-31871 CompatChangeReporter    org.onedroid.radiowave               D  Compat change id reported: 309578419; UID 10217; state: ENABLED
+2025-12-29 13:11:56.757 31871-31871 HWUI                    org.onedroid.radiowave               W  Unknown dataspace 0
+2025-12-29 13:11:56.978 31871-31901 droid.radiowave         org.onedroid.radiowave               I  Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals()
+2025-12-29 13:11:57.049 31871-31871 nativeloader            org.onedroid.radiowave               D  Load /data/app/~~82gofJJDaE2bcQOKyR_98A==/org.onedroid.radiowave-yHWyUbKyPnzgiQZYW_nOHA==/base.apk!/lib/arm64-v8a/libsqliteJni.so using ns clns-7 from class loader (caller=/data/app/~~82gofJJDaE2bcQOKyR_98A==/org.onedroid.radiowave-yHWyUbKyPnzgiQZYW_nOHA==/base.apk!classes15.dex): ok
+2025-12-29 13:11:57.145 31871-31871 droid.radiowave         org.onedroid.radiowave               W  Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+                                                                                                    Common causes for lock verification issues are non-optimized dex code
+                                                                                                    and incorrect proguard optimizations.
+2025-12-29 13:11:57.145 31871-31871 droid.radiowave         org.onedroid.radiowave               W  Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+2025-12-29 13:11:57.145 31871-31871 droid.radiowave         org.onedroid.radiowave               W  Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+2025-12-29 13:11:57.145 31871-31871 droid.radiowave         org.onedroid.radiowave               W  Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+2025-12-29 13:11:57.145 31871-31871 droid.radiowave         org.onedroid.radiowave               W  Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+2025-12-29 13:11:57.160 31871-31871 System.err              org.onedroid.radiowave               W  SLF4J(W): No SLF4J providers were found.
+2025-12-29 13:11:57.161 31871-31871 System.err              org.onedroid.radiowave               W  SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+2025-12-29 13:11:57.161 31871-31871 System.err              org.onedroid.radiowave               W  SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+2025-12-29 13:11:57.204 31871-31871 ExoPlayerImpl           org.onedroid.radiowave               I  Init 9209da7 [AndroidXMedia3/1.5.1] [emu64a, Pixel Tablet, Google, 35]
+2025-12-29 13:11:57.241 31871-31871 droid.radiowave         org.onedroid.radiowave               W  Accessing hidden method Landroid/media/AudioTrack;->getLatency()I (unsupported, reflection, allowed)
+2025-12-29 13:11:57.319 31871-31925 System.out              org.onedroid.radiowave               I  REQUEST: https://de2.api.radio-browser.info/json/stations?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true
+2025-12-29 13:11:57.319 31871-31925 System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 13:11:57.319 31871-31925 System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 13:11:57.319 31871-31925 System.out              org.onedroid.radiowave               I  -> Accept: application/json
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  -> Accept-Charset: UTF-8
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  -> Content-Type: application/json
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  -> User-Agent: RadioWave/1.0 (contact.onedroid@gmail.com)
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  CONTENT HEADERS
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  -> Content-Length: 0
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  BODY Content-Type: null
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  
+2025-12-29 13:11:57.320 31871-31925 System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 13:11:57.402 31871-31936 TrafficStats            org.onedroid.radiowave               D  tagSocket(117) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:57.517 31871-31922 EGL_emulation           org.onedroid.radiowave               I  Opening libGLESv1_CM_emulation.so
+2025-12-29 13:11:57.518 31871-31922 EGL_emulation           org.onedroid.radiowave               I  Opening libGLESv2_emulation.so
+2025-12-29 13:11:57.531 31871-31922 HWUI                    org.onedroid.radiowave               W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2025-12-29 13:11:57.531 31871-31922 HWUI                    org.onedroid.radiowave               W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2025-12-29 13:11:57.549 31871-31922 Gralloc4                org.onedroid.radiowave               I  mapper 4.x is not supported
+2025-12-29 13:11:57.697 31871-31910 HWUI                    org.onedroid.radiowave               I  Davey! duration=910ms; Flags=1, FrameTimelineVsyncId=964706, IntendedVsync=67755442724969, Vsync=67755442724969, InputEventId=0, HandleInputStart=67755443519557, AnimationStart=67755443520432, PerformTraversalsStart=67755443520849, DrawStart=67756237286557, FrameDeadline=67755459391635, FrameInterval=67755443515057, FrameStartTime=16666666, SyncQueued=67756249822932, SyncStart=67756250143307, IssueDrawCommandsStart=67756250712349, SwapBuffers=67756346278266, FrameCompleted=67756353142391, DequeueBufferDuration=2167, QueueBufferDuration=226667, GpuCompleted=67756352774641, SwapBuffersCompleted=67756353142391, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=67756346278266, 
+2025-12-29 13:11:57.698 31871-31871 Choreographer           org.onedroid.radiowave               I  Skipped 52 frames!  The application may be doing too much work on its main thread.
+2025-12-29 13:11:58.733 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=6.50ms min=1.16ms max=40.90ms count=62
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  RESPONSE: 200 OK
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  FROM: https://de2.api.radio-browser.info/json/stations?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> access-control-allow-headers: origin, x-requested-with, content-type, User-Agent
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> access-control-allow-methods: GET,POST
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> access-control-allow-origin: *
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> connection: keep-alive
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> content-length: 125114
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> content-type: application/json
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> date: Mon, 29 Dec 2025 06:11:58 GMT
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  -> server: nginx/1.24.0 (Ubuntu)
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  BODY Content-Type: application/json
+2025-12-29 13:11:58.779 31871-31925 System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 13:11:58.784 31871-31925 System.out              org.onedroid.radiowave               I  [{"changeuuid":"2ad6f3a4-b9de-4b2b-88e2-8c0774b5d659","stationuuid":"96126e82-0601-11e8-ae97-52543be04c81","serveruuid":"c80b13ee-2f8e-46fb-a668-6b883054d1cd","name":"NPO Radio 2","url":"http://icecast.omroep.nl/radio2-bb-mp3","url_resolved":"http://icecast.omroep.nl/radio2-bb-mp3","homepage":"http://www.nporadio2.nl/","favicon":"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/NPO_Radio_2_logo.svg/640px-NPO_Radio_2_logo.svg.png","tags":"evergreens,talk","country":"The Netherlands","countrycode":"NL","iso_3166_2":"","state":"","language":"dutch","languagecodes":"nl","votes":11011,"lastchangetime":"2025-08-09 07:42:30","lastchangetime_iso8601":"2025-08-09T07:42:30Z","codec":"MP3","bitrate":192,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-28 18:57:37","lastchecktime_iso8601":"2025-12-28T18:57:37Z","lastcheckoktime":"2025-12-28 18:57:37","lastcheckoktime_iso8601":"2025-12-28T18:57:37Z","lastlocalchecktime":"2025-12-28 17:14:19","lastlocalchecktime_iso8601":"2025-12-28T17:14:19Z","clicktimestamp":"2025-12-29 06:10:00","clicktimestamp_iso8601":"2025-12-29T06:10:00Z","clickcount":3133,"clicktrend":-46,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"d894d03d-5504-4357-bfd9-aa28f3aba0f3","stationuuid":"78012206-1aa1-11e9-a80b-52543be04c81","serveruuid":"381004a8-87d5-4a5c-9468-54f481708205","name":"MANGORADIO","url":"https://mangoradio.stream.laut.fm/mangoradio","url_resolved":"https://mangoradio.stream.laut.fm/mangoradio","homepage":"https://mangoradio.de/","favicon":"https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp","tags":"music,variety","country":"Germany","countrycode":"DE","iso_3166_2":"DE-RP","state":"Rheinland-Pfalz","language":"german","languagecodes":"DE,EN","votes":770962,"lastchangetime":"2025-12-29 00:28:13","lastchangetime_iso8601":"2025-12-29T00:28:13Z","codec":"MP3","bitrate":128,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-29 00:34:56","lastchecktime_iso8601":"2025-12-29T00:34:56Z","lastcheckoktime":"2025-12-29 00:34:56","lastcheckoktime_iso8601":"2025-12-29T00:34:56Z","lastlocalchecktime":"2025-12-28 10:27:09","lastlocalchecktime_iso8601":"2025-12-28T10:27:09Z","clicktimestamp":"2025-12-29 06:11:42","clicktimestamp_iso8601":"2025-12-29T06:11:42Z","clickcount":1613,"clicktrend":-11,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"0e66b8f8-326f-4d9b-95a2-7b42856bd22b","stationuuid":"d1a54d2e-623e-4970-ab11-35f7b56c5ec3","serveruuid":"c2de24cb-8785-4f78-bd45-e776a74852b2","name":"Classic Vinyl HD","url":"https://icecast.walmradio.com:8443/classic","url_resolved":"https://icecast.walmradio.com:8443/classic","homepage":"https://walmradio.com/classic","favicon":"https://icecast.walmradio.com:8443/classic.jpg","tags":"1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,orchestral,otr,relaxation,strings,swing,unwind,walm","country":"The United States Of America","countrycode":"US","iso_3166_2":"US-NY","state":"New York NY","language":"english","languagecodes":"en","votes":234547,"lastchangetime":"2025-08-09 06:51:31","lastchangetime_iso8601":"2025-08-09T06:51:31Z","codec":"MP3","bitrate":320,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-28 11:57:27","lastchecktime_iso8601":"2025-12-28T11:57:27Z","lastcheckoktime":"2025-12-28 11:57:27","lastcheckoktime_iso8601":"2025-12-28T11:57:27Z","lastlocalchecktime":"2025-12-28 07:16:40","lastlocalchecktime_iso8601":"2025-12-28T07:16:40Z","clicktimestamp":"2025-12-29 06:08:15","clicktimestamp_iso8601":"2025-12-29T06:08:15Z","clickcount":1555,"clicktrend":-30,"ssl_error":0,"geo_lat":40.75166,"geo_long":-73.97538,"geo_distance":null,"has_extended_info":true},{"changeuuid":"834db68a-cbe7-430c-9cd1-a41283b83039","stationuuid":"9617a958-0601-11e8-ae97-52543be04c81","serveruuid":"d8b8047b-0da7-4d54-a1ed-f726ee6d8b92","name":"Radio Paradise Main Mix (EU) 320k AAC","url":"http://stream-uk1.radioparadise.com/aac-320","url_res
+2025-12-29 13:11:58.784 31871-31925 System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 13:11:58.934 31871-31925 TrafficStats            org.onedroid.radiowave               D  tagSocket(147) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:58.984 31871-31927 TrafficStats            org.onedroid.radiowave               D  tagSocket(166) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.012 31871-31926 TrafficStats            org.onedroid.radiowave               D  tagSocket(167) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.030 31871-31950 TrafficStats            org.onedroid.radiowave               D  tagSocket(171) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.040 31871-31929 TrafficStats            org.onedroid.radiowave               D  tagSocket(170) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.053 31871-31951 TrafficStats            org.onedroid.radiowave               D  tagSocket(172) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.056 31871-31976 TrafficStats            org.onedroid.radiowave               D  tagSocket(173) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.068 31871-31980 TrafficStats            org.onedroid.radiowave               D  tagSocket(174) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.099 31871-32000 TrafficStats            org.onedroid.radiowave               D  tagSocket(185) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.116 31871-31926 TrafficStats            org.onedroid.radiowave               D  tagSocket(180) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.117 31871-31985 TrafficStats            org.onedroid.radiowave               D  tagSocket(189) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.134 31871-31990 TrafficStats            org.onedroid.radiowave               D  tagSocket(184) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.151 31871-32008 HWUI                    org.onedroid.radiowave               W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2025-12-29 13:11:59.152 31871-32008 HWUI                    org.onedroid.radiowave               W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2025-12-29 13:11:59.196 31871-31928 TrafficStats            org.onedroid.radiowave               D  tagSocket(162) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.232 31871-31927 TrafficStats            org.onedroid.radiowave               D  tagSocket(192) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.256 31871-32004 TrafficStats            org.onedroid.radiowave               D  tagSocket(216) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.259 31871-31951 TrafficStats            org.onedroid.radiowave               D  tagSocket(202) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.272 31871-31989 TrafficStats            org.onedroid.radiowave               D  tagSocket(167) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.279 31871-31990 TrafficStats            org.onedroid.radiowave               D  tagSocket(204) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.282 31871-32006 TrafficStats            org.onedroid.radiowave               D  tagSocket(210) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.289 31871-32000 TrafficStats            org.onedroid.radiowave               D  tagSocket(215) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.334 31871-31925 TrafficStats            org.onedroid.radiowave               D  tagSocket(218) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.358 31871-32031 TrafficStats            org.onedroid.radiowave               D  tagSocket(227) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.388 31871-32041 TrafficStats            org.onedroid.radiowave               D  tagSocket(168) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.404 31871-31976 TrafficStats            org.onedroid.radiowave               D  tagSocket(230) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.454 31871-32036 TrafficStats            org.onedroid.radiowave               D  tagSocket(242) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.489 31871-32005 TrafficStats            org.onedroid.radiowave               D  tagSocket(241) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.512 31871-32037 TrafficStats            org.onedroid.radiowave               D  tagSocket(243) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.560 31871-31953 TrafficStats            org.onedroid.radiowave               D  tagSocket(179) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.561 31871-31952 TrafficStats            org.onedroid.radiowave               D  tagSocket(165) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.573 31871-32007 TrafficStats            org.onedroid.radiowave               D  tagSocket(195) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.588 31871-31871 Choreographer           org.onedroid.radiowave               I  Skipped 44 frames!  The application may be doing too much work on its main thread.
+2025-12-29 13:11:59.595 31871-31909 HWUI                    org.onedroid.radiowave               I  Davey! duration=833ms; Flags=0, FrameTimelineVsyncId=965743, IntendedVsync=67757426058223, Vsync=67757492724887, InputEventId=0, HandleInputStart=67757495440975, AnimationStart=67757495441808, PerformTraversalsStart=67757503707850, DrawStart=67758217250683, FrameDeadline=67757476058221, FrameInterval=67757495435975, FrameStartTime=16666666, SyncQueued=67758245868517, SyncStart=67758246055308, IssueDrawCommandsStart=67758246296558, SwapBuffers=67758251141308, FrameCompleted=67758260200392, DequeueBufferDuration=2667, QueueBufferDuration=149250, GpuCompleted=67758260200392, SwapBuffersCompleted=67758252647100, DisplayPresentTime=0, CommandSubmissionCompleted=67758251141308, 
+2025-12-29 13:11:59.621 31871-31990 TrafficStats            org.onedroid.radiowave               D  tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.719 31871-32030 TrafficStats            org.onedroid.radiowave               D  tagSocket(5) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.722 31871-32006 TrafficStats            org.onedroid.radiowave               D  tagSocket(185) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:11:59.763 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=333.99ms min=1.59ms max=824.25ms count=3
+2025-12-29 13:11:59.780 31871-32007 TrafficStats            org.onedroid.radiowave               D  tagSocket(140) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:12:00.765 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.23ms min=2.17ms max=18.64ms count=61
+2025-12-29 13:12:01.765 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.21ms min=2.20ms max=4.51ms count=60
+2025-12-29 13:12:01.932 31871-32077 ProfileInstaller        org.onedroid.radiowave               D  Installing profile for org.onedroid.radiowave
+2025-12-29 13:12:02.782 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.77ms min=2.14ms max=4.42ms count=61
+2025-12-29 13:12:03.799 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.74ms min=2.10ms max=3.81ms count=61
+2025-12-29 13:12:04.799 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.70ms min=2.17ms max=3.56ms count=60
+2025-12-29 13:12:05.814 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.77ms min=2.20ms max=4.22ms count=61
+2025-12-29 13:12:06.815 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.72ms min=2.07ms max=4.52ms count=60
+2025-12-29 13:12:07.815 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.63ms min=2.03ms max=3.81ms count=60
+2025-12-29 13:12:08.831 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.72ms min=2.10ms max=4.11ms count=61
+2025-12-29 13:12:09.832 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.60ms min=2.14ms max=3.62ms count=60
+2025-12-29 13:12:10.848 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.79ms min=2.30ms max=4.10ms count=61
+2025-12-29 13:12:11.865 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.65ms min=2.14ms max=3.56ms count=61
+2025-12-29 13:12:12.881 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.71ms min=2.05ms max=3.76ms count=61
+2025-12-29 13:12:13.898 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.74ms min=2.06ms max=4.19ms count=61
+2025-12-29 13:12:14.899 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.53ms min=1.98ms max=3.27ms count=60
+2025-12-29 13:12:15.900 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.66ms min=2.10ms max=3.84ms count=60
+2025-12-29 13:12:16.914 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.63ms min=2.15ms max=3.84ms count=61
+2025-12-29 13:12:17.948 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.10ms min=2.01ms max=35.88ms count=60
+2025-12-29 13:12:18.088 31871-31871 WindowOnBackDispatcher  org.onedroid.radiowave               W  OnBackInvokedCallback is not enabled for the application.
+                                                                                                    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2025-12-29 13:12:18.335 31871-31871 InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=false)
+2025-12-29 13:12:18.338 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:c99eb0a5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+2025-12-29 13:12:18.340 31871-31871 InputMethodManager      org.onedroid.radiowave               D  showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f68ba9b VFED..... .F....ID 0,0-1600,2560 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+2025-12-29 13:12:18.404 31871-31871 RemoteInpu...ectionImpl org.onedroid.radiowave               W  requestCursorUpdates on inactive InputConnection
+2025-12-29 13:12:18.408 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:a13fb3f7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+2025-12-29 13:12:18.408 31871-31871 InputMethodManager      org.onedroid.radiowave               D  showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f68ba9b VFED..... .F...... 0,0-1600,2560 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+2025-12-29 13:12:18.512 31871-31871 InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=false)
+2025-12-29 13:12:18.512 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:bf2b3123: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+2025-12-29 13:12:18.513 31871-31871 InputMethodManager      org.onedroid.radiowave               D  showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f68ba9b VFED..... .F....I. 0,0-1600,2560 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+2025-12-29 13:12:18.556 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:54c4e724: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+2025-12-29 13:12:18.556 31871-31871 InputMethodManager      org.onedroid.radiowave               D  showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f68ba9b VFED..... .F....I. 0,0-1600,2560 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+2025-12-29 13:12:18.605 31871-31871 InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=true)
+2025-12-29 13:12:18.613 31871-31871 InteractionJankMonitor  org.onedroid.radiowave               W  Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=org.onedroid.radiowave
+2025-12-29 13:12:18.619 31871-31871 InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=true)
+2025-12-29 13:12:18.619 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:bf2b3123: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+2025-12-29 13:12:18.619 31871-31871 InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=true)
+2025-12-29 13:12:18.619 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:54c4e724: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+2025-12-29 13:12:18.914 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:a13fb3f7: onShown
+2025-12-29 13:12:18.949 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=15.86ms min=4.74ms max=22.29ms count=60
+2025-12-29 13:12:19.901 31871-32060 TrafficStats            org.onedroid.radiowave               D  tagSocket(173) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:12:19.901 31871-32059 TrafficStats            org.onedroid.radiowave               D  tagSocket(175) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:12:20.403 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=181.84ms min=14.14ms max=503.65ms count=8
+2025-12-29 13:12:21.814 31871-32060 System.out              org.onedroid.radiowave               I  REQUEST: https://de2.api.radio-browser.info/json/stations/search?name=USA&limit=50&hidebroken=true&order=clickcount
+2025-12-29 13:12:21.815 31871-32060 System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  -> Accept: application/json
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  -> Accept-Charset: UTF-8
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  -> Content-Type: application/json
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  -> User-Agent: RadioWave/1.0 (contact.onedroid@gmail.com)
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  CONTENT HEADERS
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  -> Content-Length: 0
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  BODY Content-Type: null
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 13:12:21.816 31871-32060 System.out              org.onedroid.radiowave               I  
+2025-12-29 13:12:21.817 31871-32060 System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 13:12:21.833 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=52.11ms min=0.99ms max=498.73ms count=24
+2025-12-29 13:12:22.593 31871-32059 System.out              org.onedroid.radiowave               I  RESPONSE: 200 OK
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  FROM: https://de2.api.radio-browser.info/json/stations/search?name=USA&limit=50&hidebroken=true&order=clickcount
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> access-control-allow-headers: origin, x-requested-with, content-type, User-Agent
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> access-control-allow-methods: GET,POST
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> access-control-allow-origin: *
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> connection: keep-alive
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> content-length: 59951
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> content-type: application/json
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> date: Mon, 29 Dec 2025 06:12:22 GMT
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  -> server: nginx/1.24.0 (Ubuntu)
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  BODY Content-Type: application/json
+2025-12-29 13:12:22.594 31871-32059 System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 13:12:22.595 31871-32059 System.out              org.onedroid.radiowave               I  [{"changeuuid":"da6560a0-96a1-468a-8022-8e0ac20a9b35","stationuuid":"46ac5627-db1f-11e9-a8ba-52543be04c81","serveruuid":"b546c18c-9416-42a2-a6ad-9c2b25a3e4de","name":"Radio Zusa","url":"http://funkturm.radio-zusa.net:8000/mp3","url_resolved":"http://funkturm.radio-zusa.net:8000/mp3","homepage":"http://zusa.de/","favicon":"http://zusa.de/images/favicon.ico","tags":"","country":"","countrycode":"","iso_3166_2":"","state":"","language":"","languagecodes":"","votes":59,"lastchangetime":"2025-08-08 16:03:18","lastchangetime_iso8601":"2025-08-08T16:03:18Z","codec":"MP3","bitrate":192,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-29 02:04:29","lastchecktime_iso8601":"2025-12-29T02:04:29Z","lastcheckoktime":"2025-12-29 02:04:29","lastcheckoktime_iso8601":"2025-12-29T02:04:29Z","lastlocalchecktime":"2025-12-28 22:04:45","lastlocalchecktime_iso8601":"2025-12-28T22:04:45Z","clicktimestamp":"","clicktimestamp_iso8601":null,"clickcount":0,"clicktrend":0,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"72d28088-9f8f-4702-af19-38a718bbdefe","stationuuid":"c9a9a4b9-f1d9-411b-a5a9-d9a48d4b8981","serveruuid":"eecd641a-934a-404d-adaa-9fbd35600ff9","name":"USA Oro  128","url":"http://stream.zenolive.com/sgtsnxe1b1duv","url_resolved":"http://stream-173.zeno.fm/sgtsnxe1b1duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzZ3RzbnhlMWIxZHV2IiwiaG9zdCI6InN0cmVhbS0xNzMuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiQWNvbnhFaU5Td0dubVd1N25DUlhxUSIsImlhdCI6MTc2NjkzNDAwNSwiZXhwIjoxNzY2OTM0MDY1fQ.BdoBSznPHA_z9afmsC8UPx27zNcQ_iRRa-nUYEA07Kk","homepage":"","favicon":"","tags":"","country":"","countrycode":"","iso_3166_2":"","state":"","language":"","languagecodes":"","votes":49,"lastchangetime":"2025-08-08 16:03:18","lastchangetime_iso8601":"2025-08-08T16:03:18Z","codec":"MP3","bitrate":0,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-28 15:00:14","lastchecktime_iso8601":"2025-12-28T15:00:14Z","lastcheckoktime":"2025-12-28 15:00:14","lastcheckoktime_iso8601":"2025-12-28T15:00:14Z","lastlocalchecktime":"2025-12-28 15:00:14","lastlocalchecktime_iso8601":"2025-12-28T15:00:14Z","clicktimestamp":"","clicktimestamp_iso8601":null,"clickcount":0,"clicktrend":0,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"904c3985-42d6-4733-91ab-7551ecf520db","stationuuid":"6e5ee969-4a85-4c5c-9402-536c2a98cdb9","serveruuid":"295f05e6-adf4-4cd5-bf03-de4bd1695647","name":"Radio Danz (USA) 64k AAC+","url":"http://server1.radiodanz.com:8010/;","url_resolved":"http://server1.radiodanz.com:8010/;","homepage":"https://www.radiodanz.com/","favicon":"","tags":"edm,electronic dance music,no ads","country":"The United States Of America","countrycode":"US","iso_3166_2":"","state":"Miami FL","language":"english","languagecodes":"en","votes":43,"lastchangetime":"2025-08-08 23:25:50","lastchangetime_iso8601":"2025-08-08T23:25:50Z","codec":"AAC+","bitrate":64,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-29 01:58:33","lastchecktime_iso8601":"2025-12-29T01:58:33Z","lastcheckoktime":"2025-12-29 01:58:33","lastcheckoktime_iso8601":"2025-12-29T01:58:33Z","lastlocalchecktime":"2025-12-28 07:11:47","lastlocalchecktime_iso8601":"2025-12-28T07:11:47Z","clicktimestamp":"","clicktimestamp_iso8601":null,"clickcount":0,"clicktrend":0,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"1ad12c19-a333-478b-92a6-7082692568e1","stationuuid":"4f525743-db20-11e9-a8ba-52543be04c81","serveruuid":"b546c18c-9416-42a2-a6ad-9c2b25a3e4de","name":"Radio Zusa","url":"http://funkturm.radio-zusa.net:8000/ogg","url_resolved":"http://funkturm.radio-zusa.net:8000/ogg","homepage":"http://zusa.de/","favicon":"http://zusa.de/images/favicon.ico","tags":"","country":"","countrycode":"","iso_3166_2":"","state":"","language":"","languagecodes":"","votes":34,"lastchangetime":"2025-08-08 16:03:18","lastchangetime_iso8601":"2025-08-08T16:03:18Z","codec":"OGG","bitrate":128,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-2
+2025-12-29 13:12:22.595 31871-32059 System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 13:12:22.847 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=20.68ms min=5.82ms max=189.69ms count=49
+2025-12-29 13:12:23.870 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=511.21ms min=504.44ms max=517.98ms count=2
+2025-12-29 13:12:25.367 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=498.94ms min=498.61ms max=499.38ms count=3
+2025-12-29 13:12:26.383 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=507.90ms min=499.77ms max=516.03ms count=2
+2025-12-29 13:12:27.387 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=502.02ms min=501.89ms max=502.15ms count=2
+2025-12-29 13:12:28.881 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=497.76ms min=485.18ms max=511.07ms count=3
+2025-12-29 13:12:29.801 31871-31932 ExoPlayerImplInternal   org.onedroid.radiowave               E  Playback error (Explain with AI)
+                                                                                                      androidx.media3.exoplayer.ExoPlaybackException: Source error
+                                                                                                          at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:737)
+                                                                                                          at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:709)
+                                                                                                          at android.os.Handler.dispatchMessage(Handler.java:103)
+                                                                                                          at android.os.Looper.loopOnce(Looper.java:232)
+                                                                                                          at android.os.Looper.loop(Looper.java:317)
+                                                                                                          at android.os.HandlerThread.run(HandlerThread.java:85)
+                                                                                                      Caused by: androidx.media3.datasource.HttpDataSource$CleartextNotPermittedException: Cleartext HTTP traffic not permitted. See https://developer.android.com/guide/topics/media/issues/cleartext-not-permitted
+                                                                                                          at androidx.media3.datasource.DefaultHttpDataSource.open(DefaultHttpDataSource.java:370)
+                                                                                                          at androidx.media3.datasource.DefaultDataSource.open(DefaultDataSource.java:275)
+                                                                                                          at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:87)
+                                                                                                          at androidx.media3.exoplayer.source.ProgressiveMediaPeriod$ExtractingLoadable.load(ProgressiveMediaPeriod.java:1085)
+                                                                                                          at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:450)
+                                                                                                          at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+                                                                                                          at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+                                                                                                          at java.lang.Thread.run(Thread.java:1012)
+                                                                                                      Caused by: java.io.IOException: Cleartext HTTP traffic to funkturm.radio-zusa.net not permitted
+                                                                                                          at com.android.okhttp.HttpHandler$CleartextURLFilter.checkURLPermitted(HttpHandler.java:127)
+                                                                                                          at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:462)
+                                                                                                          at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+                                                                                                          at androidx.media3.datasource.DefaultHttpDataSource.makeConnection(DefaultHttpDataSource.java:644)
+                                                                                                          at androidx.media3.datasource.DefaultHttpDataSource.makeConnection(DefaultHttpDataSource.java:525)
+                                                                                                          at androidx.media3.datasource.DefaultHttpDataSource.open(DefaultHttpDataSource.java:364)
+                                                                                                          at androidx.media3.datasource.DefaultDataSource.open(DefaultDataSource.java:275) 
+                                                                                                          at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:87) 
+                                                                                                          at androidx.media3.exoplayer.source.ProgressiveMediaPeriod$ExtractingLoadable.load(ProgressiveMediaPeriod.java:1085) 
+                                                                                                          at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:450) 
+                                                                                                          at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145) 
+                                                                                                          at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644) 
+                                                                                                          at java.lang.Thread.run(Thread.java:1012) 
+2025-12-29 13:12:30.015 31871-32059 TrafficStats            org.onedroid.radiowave               D  tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:12:30.036 31871-32032 TrafficStats            org.onedroid.radiowave               D  tagSocket(182) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:12:30.038 31871-31952 TrafficStats            org.onedroid.radiowave               D  tagSocket(238) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:12:30.075 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=397.97ms min=285.91ms max=518.95ms count=3
+2025-12-29 13:12:30.110 31871-31871 InsetsController        org.onedroid.radiowave               D  hide(ime(), fromIme=false)
+2025-12-29 13:12:30.111 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:cf63586e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+2025-12-29 13:12:30.111 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:b74b4c4f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser false
+2025-12-29 13:12:30.158 31871-31871 InsetsController        org.onedroid.radiowave               D  hide(ime(), fromIme=true)
+2025-12-29 13:12:30.160 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:b74b4c4f: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+2025-12-29 13:12:30.431 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:2ff50b3a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+2025-12-29 13:12:30.431 31871-31871 ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:cf63586e: onHidden
+2025-12-29 13:12:31.082 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=5.10ms min=2.36ms max=63.29ms count=57
+2025-12-29 13:12:35.877 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=71.80ms min=2.39ms max=3865.67ms count=56
+2025-12-29 13:12:36.881 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.07ms min=2.51ms max=87.52ms count=55
+2025-12-29 13:12:37.883 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.70ms min=14.74ms max=19.62ms count=60
+2025-12-29 13:13:07.969 31871-31871 VRI[MainActivity]       org.onedroid.radiowave               D  visibilityChanged oldVisibility=true newVisibility=false
+2025-12-29 13:13:08.031 31871-31871 ExoPlayerImpl           org.onedroid.radiowave               I  Release 9209da7 [AndroidXMedia3/1.5.1] [emu64a, Pixel Tablet, Google, 35] [media3.common, media3.exoplayer, media3.decoder, media3.datasource]
+2025-12-29 13:13:08.034 31871-31871 WindowOnBackDispatcher  org.onedroid.radiowave               W  sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d4ccf96
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  REQUEST: https://de2.api.radio-browser.info/json/stations?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  -> Accept: application/json
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  -> Accept-Charset: UTF-8
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  -> Content-Type: application/json
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  -> User-Agent: RadioWave/1.0 (contact.onedroid@gmail.com)
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  CONTENT HEADERS
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  -> Content-Length: 0
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  BODY Content-Type: null
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  
+2025-12-29 13:13:09.225 31871-32000 System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 13:13:09.257 31871-31922 HWUI                    org.onedroid.radiowave               W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2025-12-29 13:13:09.257 31871-31922 HWUI                    org.onedroid.radiowave               W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  RESPONSE: 200 OK
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  FROM: https://de2.api.radio-browser.info/json/stations?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> access-control-allow-headers: origin, x-requested-with, content-type, User-Agent
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> access-control-allow-methods: GET,POST
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> access-control-allow-origin: *
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> connection: keep-alive
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> content-length: 125114
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> content-type: application/json
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> date: Mon, 29 Dec 2025 06:13:09 GMT
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  -> server: nginx/1.24.0 (Ubuntu)
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  BODY Content-Type: application/json
+2025-12-29 13:13:10.074 31871-31976 System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 13:13:10.076 31871-31976 System.out              org.onedroid.radiowave               I  [{"changeuuid":"2ad6f3a4-b9de-4b2b-88e2-8c0774b5d659","stationuuid":"96126e82-0601-11e8-ae97-52543be04c81","serveruuid":"c80b13ee-2f8e-46fb-a668-6b883054d1cd","name":"NPO Radio 2","url":"http://icecast.omroep.nl/radio2-bb-mp3","url_resolved":"http://icecast.omroep.nl/radio2-bb-mp3","homepage":"http://www.nporadio2.nl/","favicon":"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/NPO_Radio_2_logo.svg/640px-NPO_Radio_2_logo.svg.png","tags":"evergreens,talk","country":"The Netherlands","countrycode":"NL","iso_3166_2":"","state":"","language":"dutch","languagecodes":"nl","votes":11011,"lastchangetime":"2025-08-09 07:42:30","lastchangetime_iso8601":"2025-08-09T07:42:30Z","codec":"MP3","bitrate":192,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-28 18:57:37","lastchecktime_iso8601":"2025-12-28T18:57:37Z","lastcheckoktime":"2025-12-28 18:57:37","lastcheckoktime_iso8601":"2025-12-28T18:57:37Z","lastlocalchecktime":"2025-12-28 17:14:19","lastlocalchecktime_iso8601":"2025-12-28T17:14:19Z","clicktimestamp":"2025-12-29 06:10:00","clicktimestamp_iso8601":"2025-12-29T06:10:00Z","clickcount":3133,"clicktrend":-46,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"d894d03d-5504-4357-bfd9-aa28f3aba0f3","stationuuid":"78012206-1aa1-11e9-a80b-52543be04c81","serveruuid":"381004a8-87d5-4a5c-9468-54f481708205","name":"MANGORADIO","url":"https://mangoradio.stream.laut.fm/mangoradio","url_resolved":"https://mangoradio.stream.laut.fm/mangoradio","homepage":"https://mangoradio.de/","favicon":"https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp","tags":"music,variety","country":"Germany","countrycode":"DE","iso_3166_2":"DE-RP","state":"Rheinland-Pfalz","language":"german","languagecodes":"DE,EN","votes":770962,"lastchangetime":"2025-12-29 00:28:13","lastchangetime_iso8601":"2025-12-29T00:28:13Z","codec":"MP3","bitrate":128,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-29 00:34:56","lastchecktime_iso8601":"2025-12-29T00:34:56Z","lastcheckoktime":"2025-12-29 00:34:56","lastcheckoktime_iso8601":"2025-12-29T00:34:56Z","lastlocalchecktime":"2025-12-28 10:27:09","lastlocalchecktime_iso8601":"2025-12-28T10:27:09Z","clicktimestamp":"2025-12-29 06:11:42","clicktimestamp_iso8601":"2025-12-29T06:11:42Z","clickcount":1613,"clicktrend":-11,"ssl_error":0,"geo_lat":null,"geo_long":null,"geo_distance":null,"has_extended_info":false},{"changeuuid":"0e66b8f8-326f-4d9b-95a2-7b42856bd22b","stationuuid":"d1a54d2e-623e-4970-ab11-35f7b56c5ec3","serveruuid":"c2de24cb-8785-4f78-bd45-e776a74852b2","name":"Classic Vinyl HD","url":"https://icecast.walmradio.com:8443/classic","url_resolved":"https://icecast.walmradio.com:8443/classic","homepage":"https://walmradio.com/classic","favicon":"https://icecast.walmradio.com:8443/classic.jpg","tags":"1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,orchestral,otr,relaxation,strings,swing,unwind,walm","country":"The United States Of America","countrycode":"US","iso_3166_2":"US-NY","state":"New York NY","language":"english","languagecodes":"en","votes":234547,"lastchangetime":"2025-08-09 06:51:31","lastchangetime_iso8601":"2025-08-09T06:51:31Z","codec":"MP3","bitrate":320,"hls":0,"lastcheckok":1,"lastchecktime":"2025-12-28 11:57:27","lastchecktime_iso8601":"2025-12-28T11:57:27Z","lastcheckoktime":"2025-12-28 11:57:27","lastcheckoktime_iso8601":"2025-12-28T11:57:27Z","lastlocalchecktime":"2025-12-28 07:16:40","lastlocalchecktime_iso8601":"2025-12-28T07:16:40Z","clicktimestamp":"2025-12-29 06:08:15","clicktimestamp_iso8601":"2025-12-29T06:08:15Z","clickcount":1555,"clicktrend":-30,"ssl_error":0,"geo_lat":40.75166,"geo_long":-73.97538,"geo_distance":null,"has_extended_info":true},{"changeuuid":"834db68a-cbe7-430c-9cd1-a41283b83039","stationuuid":"9617a958-0601-11e8-ae97-52543be04c81","serveruuid":"d8b8047b-0da7-4d54-a1ed-f726ee6d8b92","name":"Radio Paradise Main Mix (EU) 320k AAC","url":"http://stream-uk1.radioparadise.com/aac-320","url_res
+2025-12-29 13:13:10.076 31871-31976 System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 13:13:10.204 31871-31902 droid.radiowave         org.onedroid.radiowave               W  Cleared Reference was only reachable from finalizer (only reported once)
+2025-12-29 13:13:10.365 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=18.19ms min=2.51ms max=144.64ms count=52
+2025-12-29 13:13:13.191 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=99.24ms min=2.34ms max=2411.95ms count=25
+2025-12-29 13:13:13.247 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.removeMediaSources(ExoPlayerImplInternal.java:422)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.removeMediaItemsInternal(ExoPlayerImpl.java:2460)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.removeMediaItems(ExoPlayerImpl.java:705)
+                                                                                                    	at androidx.media3.common.BasePlayer.clearMediaItems(BasePlayer.java:94)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:169)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+                                                                                                    	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120)
+2025-12-29 13:13:13.248 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993) (Explain with AI)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:13:13.251 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.setMediaSources(ExoPlayerImplInternal.java:401)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaSourcesInternal(ExoPlayerImpl.java:2385)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaSources(ExoPlayerImpl.java:634)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaItems(ExoPlayerImpl.java:597)
+                                                                                                    	at androidx.media3.common.BasePlayer.setMediaItems(BasePlayer.java:56)
+                                                                                                    	at androidx.media3.common.BasePlayer.setMediaItem(BasePlayer.java:41)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:171)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+2025-12-29 13:13:13.251 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120) (Explain with AI)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:13:13.253 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.prepare(ExoPlayerImplInternal.java:343)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.prepare(ExoPlayerImpl.java:567)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:173)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+                                                                                                    	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+2025-12-29 13:13:13.253 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828) (Explain with AI)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:13:14.199 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=8.02ms min=2.32ms max=123.05ms count=55
+2025-12-29 13:13:15.215 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.89ms min=2.26ms max=4.74ms count=61
+2025-12-29 13:13:16.216 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.06ms min=2.17ms max=4.97ms count=60
+2025-12-29 13:13:17.231 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.01ms min=2.19ms max=4.98ms count=61
+2025-12-29 13:13:18.248 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.06ms min=2.40ms max=4.43ms count=61
+2025-12-29 13:13:19.265 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.02ms min=2.30ms max=5.39ms count=61
+2025-12-29 13:13:20.281 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.95ms min=2.34ms max=4.21ms count=61
+2025-12-29 13:13:21.281 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.86ms min=2.18ms max=5.08ms count=60
+2025-12-29 13:13:22.298 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.13ms min=2.04ms max=14.83ms count=61
+2025-12-29 13:13:23.298 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.89ms min=2.25ms max=4.22ms count=60
+2025-12-29 13:13:24.298 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.87ms min=2.16ms max=4.34ms count=60
+2025-12-29 13:13:25.299 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.89ms min=2.20ms max=5.01ms count=60
+2025-12-29 13:13:26.316 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.91ms min=2.19ms max=6.46ms count=61
+2025-12-29 13:13:27.331 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.95ms min=2.34ms max=4.54ms count=61
+2025-12-29 13:13:28.332 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.77ms min=2.15ms max=4.03ms count=60
+2025-12-29 13:13:29.333 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.07ms min=2.30ms max=5.94ms count=60
+2025-12-29 13:13:30.348 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.89ms min=2.22ms max=4.76ms count=61
+2025-12-29 13:13:31.365 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.77ms min=2.17ms max=4.16ms count=61
+2025-12-29 13:13:32.383 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.92ms min=2.32ms max=4.48ms count=61
+2025-12-29 13:13:33.398 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.20ms min=2.39ms max=5.55ms count=61
+2025-12-29 13:13:34.398 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.81ms min=2.27ms max=3.70ms count=60
+2025-12-29 13:13:35.399 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.10ms min=2.33ms max=4.71ms count=60
+2025-12-29 13:13:36.415 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.03ms min=2.29ms max=5.08ms count=61
+2025-12-29 13:13:37.416 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.87ms min=2.33ms max=4.24ms count=60
+2025-12-29 13:13:38.431 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.03ms min=2.41ms max=4.71ms count=61
+2025-12-29 13:13:39.432 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.26ms min=2.49ms max=5.14ms count=60
+2025-12-29 13:13:40.448 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.01ms min=2.19ms max=4.66ms count=61
+2025-12-29 13:13:41.448 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.03ms min=2.28ms max=6.10ms count=60
+2025-12-29 13:13:42.466 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.02ms min=2.38ms max=5.18ms count=61
+2025-12-29 13:13:43.483 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.04ms min=2.17ms max=4.94ms count=61
+2025-12-29 13:13:44.498 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.82ms min=2.26ms max=3.91ms count=61
+2025-12-29 13:13:45.500 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.81ms min=2.26ms max=4.25ms count=60
+2025-12-29 13:13:46.515 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.86ms min=2.39ms max=4.03ms count=61
+2025-12-29 13:13:47.532 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.90ms min=2.32ms max=5.51ms count=61
+2025-12-29 13:13:48.532 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.81ms min=2.15ms max=4.36ms count=60
+2025-12-29 13:13:49.537 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=5.36ms min=2.17ms max=21.99ms count=60
+2025-12-29 13:13:49.658 31871-31871 VRI[MainActivity]       org.onedroid.radiowave               D  visibilityChanged oldVisibility=true newVisibility=false
+2025-12-29 13:13:49.671 31871-31922 HWUI                    org.onedroid.radiowave               D  endAllActiveAnimators on 0xb4000071a0fe0350 (UnprojectedRipple) with handle 0xb400007111023360
+2025-12-29 13:14:40.565 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.56ms min=2.47ms max=14.49ms count=62
+2025-12-29 13:14:41.582 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.16ms min=2.32ms max=5.44ms count=61
+2025-12-29 13:14:42.599 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.93ms min=2.39ms max=4.49ms count=61
+2025-12-29 13:14:43.599 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.15ms min=2.45ms max=4.77ms count=58
+2025-12-29 13:14:44.617 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.99ms min=2.14ms max=4.85ms count=61
+2025-12-29 13:14:45.631 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.90ms min=2.38ms max=4.07ms count=61
+2025-12-29 13:14:46.631 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.01ms min=2.21ms max=5.95ms count=60
+2025-12-29 13:14:47.631 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.75ms min=2.27ms max=33.87ms count=59
+2025-12-29 13:14:48.633 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.23ms min=2.17ms max=6.27ms count=60
+2025-12-29 13:14:49.648 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.96ms min=2.39ms max=4.25ms count=61
+2025-12-29 13:14:50.650 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.34ms min=2.20ms max=7.39ms count=58
+2025-12-29 13:14:51.652 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.08ms min=2.53ms max=9.82ms count=60
+2025-12-29 13:14:52.667 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=5.49ms min=2.53ms max=24.14ms count=60
+2025-12-29 13:14:53.683 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.85ms min=2.22ms max=10.74ms count=60
+2025-12-29 13:14:54.683 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.96ms min=2.26ms max=5.41ms count=60
+2025-12-29 13:14:55.698 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.45ms min=2.36ms max=5.04ms count=61
+2025-12-29 13:14:56.700 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.97ms min=2.40ms max=34.08ms count=59
+2025-12-29 13:14:57.714 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2.96ms min=2.39ms max=3.88ms count=61
+2025-12-29 13:14:59.367 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.65ms min=2.09ms max=18.51ms count=62
+2025-12-29 13:15:00.374 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.79ms min=2.20ms max=22.72ms count=58
+2025-12-29 13:15:01.385 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.33ms min=2.17ms max=17.45ms count=60
+2025-12-29 13:15:02.388 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.52ms min=2.29ms max=5.63ms count=60
+2025-12-29 13:15:03.402 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.34ms min=2.68ms max=11.33ms count=61
+2025-12-29 13:15:04.407 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.77ms min=2.51ms max=56.11ms count=57
+2025-12-29 13:15:05.413 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=4.72ms min=2.18ms max=39.06ms count=57
+2025-12-29 13:15:05.541 31871-31989 TrafficStats            org.onedroid.radiowave               D  tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 13:15:06.660 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=10.68ms min=2.82ms max=78.78ms count=48
+2025-12-29 13:15:07.322 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.removeMediaSources(ExoPlayerImplInternal.java:422)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.removeMediaItemsInternal(ExoPlayerImpl.java:2460)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.removeMediaItems(ExoPlayerImpl.java:705)
+                                                                                                    	at androidx.media3.common.BasePlayer.clearMediaItems(BasePlayer.java:94)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:169)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+                                                                                                    	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120)
+2025-12-29 13:15:07.322 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993) (Explain with AI)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:15:07.324 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.setMediaSources(ExoPlayerImplInternal.java:401)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaSourcesInternal(ExoPlayerImpl.java:2385)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaSources(ExoPlayerImpl.java:634)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaItems(ExoPlayerImpl.java:597)
+                                                                                                    	at androidx.media3.common.BasePlayer.setMediaItems(BasePlayer.java:56)
+                                                                                                    	at androidx.media3.common.BasePlayer.setMediaItem(BasePlayer.java:41)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:171)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+2025-12-29 13:15:07.326 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120) (Explain with AI)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:15:07.670 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=12.59ms min=2.85ms max=122.26ms count=28
+2025-12-29 13:15:07.763 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.removeMediaSources(ExoPlayerImplInternal.java:422)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.removeMediaItemsInternal(ExoPlayerImpl.java:2460)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.removeMediaItems(ExoPlayerImpl.java:705)
+                                                                                                    	at androidx.media3.common.BasePlayer.clearMediaItems(BasePlayer.java:94)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:169)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+                                                                                                    	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120)
+2025-12-29 13:15:07.764 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993) (Explain with AI)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:15:07.767 31871-31871 MessageQueue            org.onedroid.radiowave               W  Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread (Explain with AI)
+                                                                                                    java.lang.IllegalStateException: Handler (android.os.Handler) {22d8637} sending message to a Handler on a dead thread
+                                                                                                    	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:600)
+                                                                                                    	at android.os.Handler.enqueueMessage(Handler.java:787)
+                                                                                                    	at android.os.Handler.sendMessageAtTime(Handler.java:736)
+                                                                                                    	at android.os.Handler.sendMessageDelayed(Handler.java:706)
+                                                                                                    	at android.os.Handler.sendMessage(Handler.java:644)
+                                                                                                    	at android.os.Message.sendToTarget(Message.java:471)
+                                                                                                    	at androidx.media3.common.util.SystemHandlerWrapper$SystemMessage.sendToTarget(SystemHandlerWrapper.java:160)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImplInternal.setMediaSources(ExoPlayerImplInternal.java:401)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaSourcesInternal(ExoPlayerImpl.java:2385)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaSources(ExoPlayerImpl.java:634)
+                                                                                                    	at androidx.media3.exoplayer.ExoPlayerImpl.setMediaItems(ExoPlayerImpl.java:597)
+                                                                                                    	at androidx.media3.common.BasePlayer.setMediaItems(BasePlayer.java:56)
+                                                                                                    	at androidx.media3.common.BasePlayer.setMediaItem(BasePlayer.java:41)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerController.play(PlayerController.android.kt:171)
+                                                                                                    	at org.onedroid.radiowave.app.player.PlayerRepositoryImpl.play(PlayerRepositoryImpl.kt:10)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeViewModel.play(HomeViewModel.kt:95)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.invoke$lambda$1$lambda$0(HomeScreen.kt:187)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5.$r8$lambda$Hm9pc0zb3A-8C7-wLKin_hcuxiQ(Unknown Source:0)
+                                                                                                    	at org.onedroid.radiowave.presentation.home.HomeScreenKt$HomeScreen$3$1$1$5$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:639)
+                                                                                                    	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:633)
+                                                                                                    	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:255)
+                                                                                                    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:165)
+                                                                                                    	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+                                                                                                    	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:719)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:598)
+                                                                                                    	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:620)
+                                                                                                    	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1044)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:387)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:373)
+                                                                                                    	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:229)
+                                                                                                    	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:144)
+2025-12-29 13:15:07.767 31871-31871 MessageQueue            org.onedroid.radiowave               W  	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:120) (Explain with AI)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1993)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:1944)
+                                                                                                    	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:1828)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+                                                                                                    	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+                                                                                                    	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+                                                                                                    	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+                                                                                                    	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+                                                                                                    	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+                                                                                                    	at android.view.View.dispatchPointerEvent(View.java:16729)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+                                                                                                    	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+                                                                                                    	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+                                                                                                    	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+                                                                                                    	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+                                                                                                    	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+                                                                                                    	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+                                                                                                    	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+                                                                                                    	at android.os.MessageQueue.nativePollOnce(Native Method)
+                                                                                                    	at android.os.MessageQueue.next(MessageQueue.java:346)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:189)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-29 13:15:08.686 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=6.84ms min=2.35ms max=25.02ms count=54
+2025-12-29 13:15:09.702 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.22ms min=2.20ms max=4.68ms count=61
+2025-12-29 13:15:10.703 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.56ms min=2.34ms max=7.05ms count=60
+2025-12-29 13:15:11.703 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.21ms min=2.48ms max=4.94ms count=60
+2025-12-29 13:15:12.718 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.55ms min=2.60ms max=5.79ms count=61
+2025-12-29 13:15:13.719 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.33ms min=2.51ms max=4.85ms count=60
+2025-12-29 13:15:14.719 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.23ms min=2.24ms max=5.27ms count=60
+2025-12-29 13:15:15.734 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.24ms min=2.26ms max=4.81ms count=61
+2025-12-29 13:15:16.735 31871-31922 EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3.33ms min=2.38ms max=5.36ms count=60

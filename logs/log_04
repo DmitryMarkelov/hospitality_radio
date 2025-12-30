@@ -1,0 +1,182 @@
+2025-12-29 14:38:58.117  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=183.49ms min=8.84ms max=8200.15ms count=49
+2025-12-29 14:38:58.187  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  OnBackInvokedCallback is not enabled for the application.
+                                                                                                    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2025-12-29 14:39:01.515  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=1622.32ms min=32.47ms max=3212.18ms count=2
+2025-12-29 14:39:02.549  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=19.14ms min=13.35ms max=99.11ms count=54
+2025-12-29 14:39:03.551  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.69ms min=14.30ms max=19.50ms count=60
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  REQUEST: https://de2.api.radio-browser.info/json/stations/search?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true&countrycode=RU&countrycode=AE&countrycode=AG&countrycode=BA&language=espa%C3%B1ol+mexico&language=castellano.+espa%C3%B1ol
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  -> Accept: application/json
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  -> Accept-Charset: UTF-8
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  -> Content-Type: application/json
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  -> User-Agent: RadioWave/1.0 (contact.onedroid@gmail.com)
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  CONTENT HEADERS
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  -> Content-Length: 0
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  BODY Content-Type: null
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  
+2025-12-29 14:39:03.749  5067-5399  System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 14:39:03.754  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@588ce58
+2025-12-29 14:39:03.761  5067-5084  HWUI                    org.onedroid.radiowave               D  endAllActiveAnimators on 0xb40000720d6cc1e0 (UnprojectedRipple) with handle 0xb40000721d6f5380
+2025-12-29 14:39:03.779  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=105.17ms min=1.91ms max=4812.26ms count=52
+2025-12-29 14:39:04.004  5067-5397  System.out              org.onedroid.radiowave               I  RESPONSE: 200 OK
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  FROM: https://de2.api.radio-browser.info/json/stations/search?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true&countrycode=RU&countrycode=AE&countrycode=AG&countrycode=BA&language=espa%C3%B1ol+mexico&language=castellano.+espa%C3%B1ol
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> access-control-allow-headers: origin, x-requested-with, content-type, User-Agent
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> access-control-allow-methods: GET,POST
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> access-control-allow-origin: *
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> connection: keep-alive
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> content-length: 2
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> content-type: application/json
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> date: Mon, 29 Dec 2025 07:39:04 GMT
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  -> server: nginx/1.24.0 (Ubuntu)
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  BODY Content-Type: application/json
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  []
+2025-12-29 14:39:04.005  5067-5397  System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 14:40:09.750  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=3866.89ms min=1.46ms max=65702.50ms count=17
+2025-12-29 14:40:09.809  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  OnBackInvokedCallback is not enabled for the application.
+                                                                                                    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2025-12-29 14:40:11.495  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=810.50ms min=13.89ms max=1607.10ms count=2
+2025-12-29 14:40:12.501  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=17.63ms min=14.42ms max=72.18ms count=57
+2025-12-29 14:40:13.517  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=18.46ms min=14.64ms max=87.81ms count=55
+2025-12-29 14:40:14.518  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=18.52ms min=14.19ms max=111.90ms count=54
+2025-12-29 14:40:16.037  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=75.98ms min=13.26ms max=1204.86ms count=20
+2025-12-29 14:40:20.771  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=87.65ms min=14.83ms max=3771.10ms count=54
+2025-12-29 14:40:22.425  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=30.62ms min=11.88ms max=692.85ms count=54
+2025-12-29 14:40:22.439  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=238.74ms min=2.71ms max=11823.48ms count=53
+2025-12-29 14:40:23.433  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=33.60ms min=12.22ms max=447.78ms count=30
+2025-12-29 14:40:24.449  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=21.15ms min=14.01ms max=49.51ms count=48
+2025-12-29 14:40:25.449  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.94ms min=7.25ms max=31.84ms count=59
+2025-12-29 14:40:26.449  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.65ms min=8.31ms max=23.49ms count=60
+2025-12-29 14:40:27.466  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.66ms min=13.63ms max=18.83ms count=61
+2025-12-29 14:40:29.033  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=47.48ms min=14.64ms max=701.21ms count=33
+2025-12-29 14:40:30.034  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=23.25ms min=14.07ms max=286.08ms count=43
+2025-12-29 14:40:31.036  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.69ms min=14.27ms max=19.10ms count=60
+2025-12-29 14:40:33.105  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=48.10ms min=13.85ms max=1356.85ms count=43
+2025-12-29 14:40:33.122  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2670.87ms min=13.70ms max=10637.30ms count=4
+2025-12-29 14:40:34.116  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=17.73ms min=13.63ms max=72.40ms count=57
+2025-12-29 14:40:35.385  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=42.29ms min=13.92ms max=452.29ms count=30
+2025-12-29 14:40:36.400  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=19.88ms min=12.96ms max=47.12ms count=51
+2025-12-29 14:40:37.400  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.66ms min=12.94ms max=20.08ms count=60
+2025-12-29 14:40:39.120  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=55.50ms min=14.24ms max=1188.96ms count=31
+2025-12-29 14:40:40.133  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=23.52ms min=11.19ms max=319.62ms count=43
+2025-12-29 14:40:41.149  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.64ms min=13.45ms max=18.33ms count=61
+2025-12-29 14:40:42.166  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.66ms min=12.39ms max=21.30ms count=61
+2025-12-29 14:40:44.071  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=47.61ms min=15.49ms max=1239.16ms count=40
+2025-12-29 14:40:45.082  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=22.99ms min=14.00ms max=301.03ms count=44
+2025-12-29 14:40:47.288  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=71.14ms min=10.65ms max=1690.53ms count=31
+2025-12-29 14:40:47.306  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2363.96ms min=12.70ms max=13755.37ms count=6
+2025-12-29 14:40:48.789  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=27.28ms min=14.48ms max=540.26ms count=55
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  REQUEST: https://de2.api.radio-browser.info/json/stations/search?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true&countrycode=RU&countrycode=AE&countrycode=AG&countrycode=BA&countrycode=AR&language=espa%C3%B1ol+mexico&language=castellano.+espa%C3%B1ol&language=%23english&language=aboriginal+languages&language=brazilian+portuguese&language=english
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  -> Accept: application/json
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  -> Accept-Charset: UTF-8
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  -> Content-Type: application/json
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  -> User-Agent: RadioWave/1.0 (contact.onedroid@gmail.com)
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  CONTENT HEADERS
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  -> Content-Length: 0
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  BODY Content-Type: null
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  
+2025-12-29 14:40:48.867  5067-5399  System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 14:40:48.877  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@8dfe0e3
+2025-12-29 14:40:48.885  5067-5529  TrafficStats            org.onedroid.radiowave               D  tagSocket(117) with statsTag=0xffffffff, statsUid=-1
+2025-12-29 14:40:48.893  5067-5084  HWUI                    org.onedroid.radiowave               D  endAllActiveAnimators on 0xb40000720d7446b0 (UnprojectedRipple) with handle 0xb40000721d6fca60
+2025-12-29 14:40:48.910  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=801.84ms min=13.84ms max=1589.83ms count=2
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  RESPONSE: 200 OK
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  FROM: https://de2.api.radio-browser.info/json/stations/search?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true&countrycode=RU&countrycode=AE&countrycode=AG&countrycode=BA&countrycode=AR&language=espa%C3%B1ol+mexico&language=castellano.+espa%C3%B1ol&language=%23english&language=aboriginal+languages&language=brazilian+portuguese&language=english
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> access-control-allow-headers: origin, x-requested-with, content-type, User-Agent
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> access-control-allow-methods: GET,POST
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> access-control-allow-origin: *
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> connection: keep-alive
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> content-length: 2
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> content-type: application/json
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> date: Mon, 29 Dec 2025 07:40:49 GMT
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  -> server: nginx/1.24.0 (Ubuntu)
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  BODY Content-Type: application/json
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  []
+2025-12-29 14:40:49.516  5067-5089  System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 14:40:52.196  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=82.14ms min=6.87ms max=2646.69ms count=40
+2025-12-29 14:40:52.309  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  OnBackInvokedCallback is not enabled for the application.
+                                                                                                    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2025-12-29 14:40:52.326  5067-5067  InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=false)
+2025-12-29 14:40:52.326  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:a9f4e8fc: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+2025-12-29 14:40:52.327  5067-5067  InputMethodManager      org.onedroid.radiowave               D  showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{4a79c09 VFED..... .F....I. 0,0-1600,2560 aid=1073741835} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+2025-12-29 14:40:52.334  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:34d8c50c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+2025-12-29 14:40:52.334  5067-5067  InputMethodManager      org.onedroid.radiowave               D  showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{4a79c09 VFED..... .F....I. 0,0-1600,2560 aid=1073741835} flags=0 reason=SHOW_SOFT_INPUT
+2025-12-29 14:40:52.342  5067-5067  RemoteInpu...ectionImpl org.onedroid.radiowave               W  requestCursorUpdates on inactive InputConnection
+2025-12-29 14:40:52.509  5067-5067  InsetsController        org.onedroid.radiowave               D  show(ime(), fromIme=true)
+2025-12-29 14:40:52.830  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:34d8c50c: onShown
+2025-12-29 14:40:53.349  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=20.18ms min=1.82ms max=282.79ms count=53
+2025-12-29 14:40:54.358  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=504.26ms min=502.11ms max=506.41ms count=2
+2025-12-29 14:40:55.373  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=507.25ms min=495.76ms max=518.74ms count=2
+2025-12-29 14:40:56.373  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=500.40ms min=497.21ms max=503.60ms count=2
+2025-12-29 14:40:57.870  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=498.82ms min=497.02ms max=500.95ms count=3
+2025-12-29 14:40:58.888  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=508.84ms min=500.47ms max=517.21ms count=2
+2025-12-29 14:40:59.063  5067-5067  InsetsController        org.onedroid.radiowave               D  hide(ime(), fromIme=false)
+2025-12-29 14:40:59.064  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:3b9df6b1: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+2025-12-29 14:40:59.065  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:ade8192b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser false
+2025-12-29 14:40:59.073  5067-5067  InsetsController        org.onedroid.radiowave               D  hide(ime(), fromIme=true)
+2025-12-29 14:40:59.074  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:ade8192b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+2025-12-29 14:40:59.381  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:82c2892e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+2025-12-29 14:40:59.382  5067-5067  ImeTracker              org.onedroid.radiowave               I  org.onedroid.radiowave:3b9df6b1: onHidden
+2025-12-29 14:41:00.368  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=51.04ms min=12.84ms max=982.97ms count=29
+2025-12-29 14:41:00.489  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  OnBackInvokedCallback is not enabled for the application.
+                                                                                                    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2025-12-29 14:41:02.916  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=1183.79ms min=11.05ms max=2356.53ms count=2
+2025-12-29 14:41:02.922  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=47.27ms min=14.77ms max=1672.18ms count=54
+2025-12-29 14:41:04.249  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=163.56ms min=6.00ms max=787.25ms count=8
+2025-12-29 14:41:05.251  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=20.85ms min=13.48ms max=33.93ms count=48
+2025-12-29 14:41:06.266  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=18.46ms min=14.44ms max=34.47ms count=55
+2025-12-29 14:41:07.267  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=16.66ms min=14.40ms max=18.50ms count=60
+2025-12-29 14:41:08.533  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=23.88ms min=12.85ms max=400.20ms count=53
+2025-12-29 14:41:09.533  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=23.80ms min=12.52ms max=302.39ms count=42
+2025-12-29 14:41:11.437  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=90.67ms min=9.50ms max=956.28ms count=21
+2025-12-29 14:41:11.459  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=2134.21ms min=14.46ms max=8490.56ms count=4
+2025-12-29 14:41:12.515  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=19.58ms min=12.61ms max=97.83ms count=55
+2025-12-29 14:41:13.531  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=20.32ms min=12.57ms max=48.74ms count=50
+2025-12-29 14:41:14.535  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=18.93ms min=14.31ms max=32.57ms count=53
+2025-12-29 14:41:16.420  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=33.05ms min=12.46ms max=938.27ms count=57
+2025-12-29 14:41:17.448  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=25.70ms min=9.96ms max=301.80ms count=40
+2025-12-29 14:41:19.590  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=59.49ms min=12.85ms max=1258.40ms count=36
+2025-12-29 14:41:19.605  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=1357.66ms min=10.35ms max=7518.79ms count=6
+2025-12-29 14:41:20.600  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=18.04ms min=14.09ms max=67.68ms count=56
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  REQUEST: https://de2.api.radio-browser.info/json/stations/search?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true&countrycode=RU&countrycode=AE&countrycode=AG&countrycode=BA&countrycode=AR&countrycode=CO&countrycode=GB&language=espa%C3%B1ol+mexico&language=castellano.+espa%C3%B1ol&language=%23english&language=aboriginal+languages&language=brazilian+portuguese&language=english
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  -> Accept: application/json
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  -> Accept-Charset: UTF-8
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  -> Content-Type: application/json
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  -> User-Agent: RadioWave/1.0 (contact.onedroid@gmail.com)
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  CONTENT HEADERS
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  -> Content-Length: 0
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  BODY Content-Type: null
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  
+2025-12-29 14:41:20.670  5067-5090  System.out              org.onedroid.radiowave               I  BODY END
+2025-12-29 14:41:20.681  5067-5067  WindowOnBackDispatcher  org.onedroid.radiowave               W  sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@fded54b
+2025-12-29 14:41:20.689  5067-5084  HWUI                    org.onedroid.radiowave               D  endAllActiveAnimators on 0xb40000720d755510 (UnprojectedRipple) with handle 0xb40000721d6f6be0
+2025-12-29 14:41:20.703  5067-5084  EGL_emulation           org.onedroid.radiowave               D  app_time_stats: avg=548.80ms min=13.35ms max=1084.26ms count=2
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  RESPONSE: 200 OK
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  METHOD: HttpMethod(value=GET)
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  FROM: https://de2.api.radio-browser.info/json/stations/search?limit=99&offset=0&hidebroken=true&order=clickcount&reverse=true&countrycode=RU&countrycode=AE&countrycode=AG&countrycode=BA&countrycode=AR&countrycode=CO&countrycode=GB&language=espa%C3%B1ol+mexico&language=castellano.+espa%C3%B1ol&language=%23english&language=aboriginal+languages&language=brazilian+portuguese&language=english
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  COMMON HEADERS
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> access-control-allow-headers: origin, x-requested-with, content-type, User-Agent
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> access-control-allow-methods: GET,POST
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> access-control-allow-origin: *
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> connection: keep-alive
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> content-length: 2
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> content-type: application/json
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> date: Mon, 29 Dec 2025 07:41:21 GMT
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  -> server: nginx/1.24.0 (Ubuntu)
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  BODY Content-Type: application/json
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  BODY START
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  []
+2025-12-29 14:41:20.918  5067-5090  System.out              org.onedroid.radiowave               I  BODY END
